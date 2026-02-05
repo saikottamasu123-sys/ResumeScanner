@@ -1,0 +1,12 @@
+Alex Johnson
+Junior Programmer
+
+Skills:
+JavaScript, HTML, CSS, React
+
+Experience:
+Built frontend interfaces using React and Tailwind CSS.
+Worked with REST APIs for frontend integration.
+
+Education:
+B.A. in Information Systems

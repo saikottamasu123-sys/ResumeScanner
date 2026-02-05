@@ -1,0 +1,13 @@
+Jane Smith
+Backend Engineer
+
+Skills:
+Python, FastAPI, Docker, AWS, PostgreSQL, Git
+
+Experience:
+Developed scalable backend services using FastAPI and Docker.
+Deployed cloud-native applications on AWS EC2.
+Designed REST APIs for microservices architecture.
+
+Education:
+M.S. in Software Engineering

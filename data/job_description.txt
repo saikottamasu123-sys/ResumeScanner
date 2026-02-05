@@ -1,0 +1,14 @@
+We are hiring a Backend Software Engineer to design and build scalable APIs and services.
+
+Requirements:
+- Strong experience with Python
+- Experience building REST APIs
+- Familiarity with SQL databases
+- Knowledge of Docker and cloud platforms (AWS preferred)
+- Understanding of data structures and algorithms
+- Experience with version control systems like Git
+
+Nice to have:
+- Experience with FastAPI or Django
+- Experience deploying applications
+- Familiarity with CI/CD pipelines

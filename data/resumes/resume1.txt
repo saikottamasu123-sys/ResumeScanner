@@ -1,0 +1,13 @@
+John Doe
+Software Developer
+
+Skills:
+Python, Java, Git, SQL, REST APIs
+
+Experience:
+Built RESTful APIs using Python and Flask.
+Worked with PostgreSQL databases to design efficient queries.
+Collaborated in agile teams using GitHub.
+
+Education:
+B.S. in Computer Science
